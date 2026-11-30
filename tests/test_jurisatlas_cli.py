@@ -690,6 +690,12 @@ class TestUXFlagsPromptsAndScripts(unittest.TestCase):
         self.assertTrue(mac_cmd.exists())
         mac_raw = mac_cmd.read_bytes()
         self.assertNotIn(b"\r", mac_raw, "Click_Here_To_Install_Mac.command must use LF line endings only")
+
+        gitattributes = CLI_DIR / ".gitattributes"
+        self.assertTrue(gitattributes.exists(), ".gitattributes is required so Windows git preserves LF on .command")
+        ga_text = gitattributes.read_text(encoding="utf-8")
+        self.assertIn("*.command text eol=lf", ga_text)
+        self.assertIn("*.bat text eol=crlf", ga_text)
         mac_text = mac_raw.decode("utf-8")
         self.assertIn("--managed-python 3.12", mac_text)
         self.assertIn("trap on_error ERR", mac_text)
