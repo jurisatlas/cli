@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-JurisAtlas Interactive Setup Installer (GUI & CLI) — v2.0.0
+JurisAtlas Interactive Setup Installer (GUI & CLI) — v2.0.1
 
 Connects desktop AI assistants to official public legislation and court portals
 across 42+ jurisdictions. Supports:
@@ -45,7 +45,7 @@ from jurisatlas_i18n import (  # noqa: E402
     t,
 )
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 
 PRESET_I18N_KEYS: dict[str, str] = {
     "EU + UK + CH": "preset_eu_uk_ch",

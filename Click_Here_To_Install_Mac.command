@@ -22,7 +22,7 @@ on_error() {
 trap on_error ERR
 
 echo "========================================================================"
-echo "  JurisAtlas v2.0 — Official Legal Sources for Your AI Assistant"
+echo "  JurisAtlas v2.0.1 — Official Legal Sources for Your AI Assistant"
 echo "  Read-Only | Free (MIT) | Never touches personal files"
 echo "========================================================================"
 echo ""

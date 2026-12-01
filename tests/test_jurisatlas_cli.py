@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Comprehensive isolated test suite for JurisAtlas CLI & GUI Installer v2.0.0."""
+"""Comprehensive isolated test suite for JurisAtlas CLI & GUI Installer v2.0.1."""
 from __future__ import annotations
 
 import copy
@@ -732,7 +732,7 @@ class TestI18n33LanguagesAndUnicodeSafety(unittest.TestCase):
 
         placeholder_re = re.compile(r"\{([a-zA-Z0-9_]+)\}")
         sample_kwargs = {
-            "version": "2.0.0",
+            "version": "2.0.1",
             "count": 43,
             "selected": 3,
             "total": 43,

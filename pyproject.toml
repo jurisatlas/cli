@@ -1,6 +1,6 @@
 [project]
 name = "jurisatlas"
-version = "2.0.0"
+version = "2.0.1"
 description = "Interactive GUI & CLI Setup Installer for JurisAtlas Legal MCP Servers (Unified & Standalone Modes, 42+ Jurisdictions)"
 readme = "README.md"
 requires-python = ">=3.11"
